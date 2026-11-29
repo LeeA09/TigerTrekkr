@@ -30,10 +30,6 @@ export const load: PageServerLoad = async ({ locals }) => {
     }
 
     const locations = data.map((loc) => {
-        const { data } = locals.supabase
-            .storage
-            .from('image_tiles')
-            .getPublicUrl(loc.imageurl);
 
         const trueUrl = `${PUBLIC_SUPABASE_URL}/storage/v1/object/public/image_tiles/${loc.imageurl}/{z}/{f}/{y}/{x}.jpg`;
         

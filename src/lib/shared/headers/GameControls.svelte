@@ -28,14 +28,14 @@
 </script>
 
 <div class="top-bar-center">
-    <button class="utility-button button-pause" onclick={() => modal.open(Pause)} title="Pause" aria-label="Pause">
+    <button class="utility-button button-pause mobile-margin" onclick={() => modal.open(Pause)} title="Pause" aria-label="Pause">
         <PauseIcon />
     </button>
-    <div class="game-display-banner">
+    <div class="game-display-banner mobile-margin">
         <TimerIcon />
         <span>{formatted_time}</span>
     </div>
-    <button class="utility-button button-skip" onclick={() => modal.open(Skip, { skip })} title="Skip" aria-label="Skip">
+    <button class="utility-button button-skip mobile-margin" onclick={() => modal.open(Skip, { skip })} title="Skip" aria-label="Skip">
         <SkipIcon/>
     </button>
 </div>
