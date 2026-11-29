@@ -1,5 +1,6 @@
 import type { PageServerLoad } from './$types';
 import { redirect } from '@sveltejs/kit';
+import { PUBLIC_SUPABASE_URL } from '$app/env/public';
 
 export const load: PageServerLoad = async ({ locals }) => {
 
@@ -34,7 +35,7 @@ export const load: PageServerLoad = async ({ locals }) => {
             .from('image_tiles')
             .getPublicUrl(loc.imageurl);
 
-        const trueUrl = `${data.publicUrl}/{z}/{f}/{y}/{x}.jpg`;
+        const trueUrl = `${PUBLIC_SUPABASE_URL}/storage/v1/object/public/image_tiles/${loc.imageurl}/{z}/{f}/{y}/{x}.jpg`;
         
         return {
             locationID: loc.locationid,
