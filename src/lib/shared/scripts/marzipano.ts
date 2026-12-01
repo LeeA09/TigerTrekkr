@@ -64,8 +64,8 @@ export async function setupPanorama({ container, imageUrl, difficulty, initialVi
                 limiter = traditionalLimiter;
                 startView = { yaw: randomYaw, pitch: 0, fov: 90 * Math.PI / 180 };
             } else if (difficulty === 'medium') {
-                // // Wierd quirks with how marzipano wraps the image, but maybe its doable with the tiling now
-                // randomYaw = (Math.random() * 270 - 135) * Math.PI / 180;
+                // Wierd quirks with how marzipano wraps the image
+                randomYaw = (Math.random() * 270 - 135) * Math.PI / 180;
                 let minYaw = randomYaw - (45 * Math.PI / 180);
                 let maxYaw = randomYaw + (45 * Math.PI / 180);
                 limiter = Marzipano.util.compose(
