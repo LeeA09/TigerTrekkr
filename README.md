@@ -29,14 +29,14 @@ TigerTrekkr has three difficulty levels that affect the player's ability to look
 | Medium | 180° rotation and zoom |
 | Hard | Zoom only; no rotation |
 
-The difficulty level is selected before starting a game and remains active throughout the round.
+The difficulty level is selected before starting a game and remains active throughout all three rounds of a game.
 
 ## How to Play
 
-1. Open TigerTrekkr.
+1. Go to [TigerTrekkr.com](tigertrekkr.com).
 2. Log in, sign up, or continue as a guest.
 3. Select a difficulty level.
-4. Explore the 360° campus image panorama.
+4. Explore the 360°/180°/still campus image panorama.
 5. Use the mini map to determine where you think the image was taken.
 6. Place your guess on the map.
 7. Submit your guess.
@@ -62,6 +62,8 @@ distance = R × c
 
 where `R` is the Earth's radius.
 
+There is also a cap on the maximum points depending on the difficulty selected, as well as a time penalty, encouraging quicker guesses.  This was decided through play-testing and careful tweaking to give the best user experience and balance difficulty.
+
 ## Technology Stack
 
 ### Frontend
@@ -80,6 +82,8 @@ where `R` is the Earth's radius.
 ### 360° Panoramas
 
 - [Marzipano](https://www.marzipano.net/)
+- Images collected using Insta360 X3
+- Images processed using Insta360 Studio, Adobe Photoshop, Python Scripts, and [Marzipano Tool](www.marzipano.net/tool)
 
 ### Database and Backend
 
@@ -103,9 +107,9 @@ TigerTrekkr was developed as a collaborative software engineering project.
 | Gina | Game logic and frontend/backend development |
 | Tessa | Image processing and frontend development |
 | Anna | Interactive guessing map and frontend consistency |
-| Lee Ann | Frontend development |
+| LeeAnn | Frontend development |
 
-Team members may contribute to additional areas of the application as needed.
+Team members contributed to additional areas of the application as needed.
 
 ## Future Improvements
 
@@ -115,7 +119,7 @@ Possible future improvements include:
 - More game modes
 - Expanded leaderboard functionality
 - Additional difficulty options
-- Mobile support
+- Expanded Mobile support
 - Additional player statistics
 - More detailed post-round information
 - Expanded authentication features
